@@ -1,0 +1,21 @@
+{
+  "name": "locallens-ai-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "LocalLens AI Studio — 100% client-side AI in the browser with Transformers.js v4 (WebGPU + WASM fallback).",
+  "type": "module",
+  "scripts": {
+    "copy-ort": "node scripts/copy-ort.mjs",
+    "predev": "node scripts/copy-ort.mjs",
+    "prebuild": "node scripts/copy-ort.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
